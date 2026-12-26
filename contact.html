@@ -13,8 +13,6 @@
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
     <style>
-        
-
         /* =========================================
            PAGE STYLES
         ========================================= */
@@ -352,8 +350,6 @@
             .rizz-footer-wrapper { grid-template-columns: 1fr 1fr; gap: 40px; }
         }
 
-        
-
         @media (max-width: 600px) {
             .rizz-footer-wrapper { grid-template-columns: 1fr; }
             .rizz-footer-bottom { flex-direction: column; gap: 15px; text-align: center; }
@@ -367,16 +363,13 @@
                 grid-template-columns: 1fr;
                 gap: 30px;
             }
-            .rizz-footer-wrapper { 
-                grid-template-columns: 1fr 1fr; 
-                gap: 40px; 
+            .rizz-footer-wrapper {
+                grid-template-columns: 1fr 1fr;
+                gap: 40px;
             }
         }
 
         @media (max-width: 768px) {
-            .navbar nav { 
-                display: none; 
-            }
             .container {
                 padding: 120px 5% 50px;
             }
@@ -390,101 +383,99 @@
         }
 
         @media (max-width: 600px) {
-            .rizz-footer-wrapper { 
-                grid-template-columns: 1fr; 
+            .rizz-footer-wrapper {
+                grid-template-columns: 1fr;
             }
-            .rizz-footer-bottom { 
-                flex-direction: column; 
-                gap: 15px; 
-                text-align: center; 
+            .rizz-footer-bottom {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
             }
         }
 
+        /* =========================================
+           GLOBAL HAMBURGER & MOBILE NAVBAR STYLES
+           ========================================= */
+        @media (min-width: 769px) {
+            .hamburger-btn {
+                display: none !important;
+            }
+        }
 
-          /* =========================================
-   GLOBAL HAMBURGER & MOBILE NAVBAR STYLES
-   ========================================= */
+        @media (max-width: 768px) {
+            .navbar {
+                height: auto !important;
+                padding: 12px 18px !important;
+                display: flex !important;
+                flex-direction: row !important;
+                flex-wrap: wrap !important;
+                justify-content: space-between !important;
+                align-items: center !important;
+                position: relative !important;
+            }
 
-@media (max-width: 768px) {
-  .navbar {
-    height: auto !important;
-    padding: 12px 18px !important;
-    flex-direction: row !important;
-    flex-wrap: wrap !important;
-    justify-content: space-between !important;
-    align-items: center !important;
-  }
+            .navbar nav {
+                display: block !important;
+            }
 
+            .hamburger-btn {
+                display: flex !important;
+                flex-direction: column;
+                justify-content: space-between;
+                width: 28px;
+                height: 20px;
+                background: transparent;
+                border: none;
+                cursor: pointer;
+                padding: 0;
+                z-index: 1001;
+            }
 
-/* Style the 3-line Hamburger Button */
-.hamburger-btn {
-    display: flex !important;
-    flex-direction: column;
-    justify-content: space-between;
-    width: 28px;
-    height: 20px;
-    background: transparent;
-    border: none;
-    cursor: pointer;
-    padding: 0;
-    z-index: 1000;
-  }
+            .hamburger-btn span {
+                display: block;
+                width: 100%;
+                height: 3px;
+                background-color: #00c853;
+                border-radius: 2px;
+                transition: all 0.3s ease;
+            }
 
-.hamburger-btn span {
-    display: block;
-    width: 100%;
-    height: 3px;
-    background-color: #00c853;
-    border-radius: 2px;
-    transition: all 0.3s ease;
-  }
+            nav ul, .nav-links {
+                display: none !important;
+                flex-direction: column !important;
+                width: 100% !important;
+                background: #ffffff;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                padding: 20px 0;
+                box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+                border-radius: 0 0 20px 20px;
+                list-style: none;
+                text-align: center;
+                z-index: 999;
+            }
 
+            nav ul.active, .nav-links.active {
+                display: flex !important;
+            }
 
-/* Mobile Screen Breakpoint Rules */
-@media (min-width: 769px) {
-  .hamburger-btn {
-    display: none !important;
-  }
-}
+            nav ul li {
+                margin: 10px 0;
+            }
 
-  /* FORCE hide navigation links by default on mobile */
-  nav ul, .nav-links {
-    display: none !important;
-    flex-direction: column !important;
-    width: 100% !important;
-    background: #ffffff;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    padding: 20px 0;
-    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
-    border-radius: 0 0 20px 20px;
-    list-style: none;
-    text-align: center;
-    z-index: 999;
-  }
+            nav ul li a {
+                font-size: 16px !important;
+                color: #0f172a !important;
+                font-weight: 600;
+            }
 
-  /* When JavaScript adds .active class, show the menu */
-  .nav-links.active {
-    display: flex !important;
-  }
-
-  nav ul li {
-    margin: 10px 0;
-  }
-
-  nav ul li a {
-    font-size: 16px !important;
-    color: #0f172a !important;
-    font-weight: 600;
-  }
-
-  .nav-right {
-    display: none; 
-  }
-}
-        
+            .nav-right {
+                display: none;
+            }
+        }
     </style>
+    
 </head>
 <body>
 
